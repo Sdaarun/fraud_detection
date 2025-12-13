@@ -7,4 +7,6 @@ def model2():
     print('added model two')
 
 def model2():
-    print('added model three')    
+    print('added model three') 
+
+print('model 2 is final one.')   
